@@ -1,0 +1,90 @@
+.book-page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem;
+}
+
+.book-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.75rem;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05);
+}
+
+.book-title {
+  margin: 0;
+  font-size: 1.45rem;
+  color: #0f172a;
+}
+
+.book-subtitle {
+  margin: 0.35rem 0 1.4rem;
+  color: #64748b;
+  font-size: 0.92rem;
+}
+
+.book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.book-form select,
+.book-form input {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background-color: #ffffff;
+}
+
+.fee-banner {
+  background-color: #f0f9ff;
+  border: 1px solid #bae6fd;
+  color: #0369a1;
+  padding: 0.85rem 1rem;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.book-btn {
+  background-color: #0f4c81;
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem 1.25rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.book-btn:hover:not(:disabled) {
+  background-color: #0c3d68;
+}
+
+.book-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.alert-success {
+  background-color: #f0fdf4;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+  padding: 0.75rem 0.95rem;
+  border-radius: 8px;
+  font-size: 0.92rem;
+}
+
+.loading-text {
+  color: #475569;
+  font-size: 0.95rem;
+}
